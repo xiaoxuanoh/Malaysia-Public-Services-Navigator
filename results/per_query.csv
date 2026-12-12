@@ -1,0 +1,61 @@
+query_id,language,service_area,query_text,expected_agency,acceptable_source_ids,method,ranked_source_ids,ranked_scores,first_relevant_rank,displayed_source_ids,abstention,outcome
+q01,ms,education,Sekolah salurkan Bantuan Awal Persekolahan macam mana?,KPM,kpm-bap,curated_keyword,kpm-bap,23.000000,1,kpm-bap,,displayed_gold
+q01,ms,education,Sekolah salurkan Bantuan Awal Persekolahan macam mana?,KPM,kpm-bap,multilingual_e5,kpm-bap|sara-portal|jkm-assistance,0.885270|0.802812|0.798608,1,kpm-bap,,displayed_gold
+q02,en,education,Which official page explains how back-to-school aid is handed out?,KPM,kpm-bap,curated_keyword,kpm-bap,15.000000,1,kpm-bap,,displayed_gold
+q02,en,education,Which official page explains how back-to-school aid is handed out?,KPM,kpm-bap,multilingual_e5,kpm-bap|jkm-assistance|rapidkl-my50,0.791770|0.773165|0.765576,1,,weak,abstained_in_scope
+q03,zh,education,教育部的开学补助是通过学校发放的吗？,KPM,kpm-bap,curated_keyword,kpm-bap,4.000000,1,kpm-bap,,displayed_gold
+q03,zh,education,教育部的开学补助是通过学校发放的吗？,KPM,kpm-bap,multilingual_e5,kpm-bap|sara-portal|jkm-assistance,0.793624|0.756843|0.756177,1,,weak,abstained_in_scope
+q04,ms,transport,Pas Mutiara di Pulau Pinang meliputi perkhidmatan apa?,MOT,mot-mutiara,curated_keyword,mot-mutiara,10.000000,1,mot-mutiara,,displayed_gold
+q04,ms,transport,Pas Mutiara di Pulau Pinang meliputi perkhidmatan apa?,MOT,mot-mutiara,multilingual_e5,mot-mutiara|rapidkl-my50|rapidkl-passes,0.835951|0.804953|0.781591,1,mot-mutiara,,displayed_gold
+q05,en,transport,Where does MOT explain the monthly pass for Penang buses and ferries?,MOT,mot-mutiara,curated_keyword,,,,,weak,abstained_in_scope
+q05,en,transport,Where does MOT explain the monthly pass for Penang buses and ferries?,MOT,mot-mutiara,multilingual_e5,mot-mutiara|rapidkl-passes|rapidkl-my50,0.873172|0.791621|0.788166,1,mot-mutiara,,displayed_gold
+q06,zh,transport,在哪里看槟城渡轮月票的官方介绍？,MOT,mot-mutiara,curated_keyword,mot-mutiara,6.000000,1,mot-mutiara,,displayed_gold
+q06,zh,transport,在哪里看槟城渡轮月票的官方介绍？,MOT,mot-mutiara,multilingual_e5,rapidkl-my50|mysejahtera-appointments|rapidkl-passes,0.785468|0.769401|0.765305,,,weak,abstained_in_scope
+q07,ms,finance,Kat mana soalan lazim bantuan SARA?,MOF / MyKasih,sara-portal,curated_keyword,sara-portal,4.000000,1,sara-portal,,displayed_gold
+q07,ms,finance,Kat mana soalan lazim bantuan SARA?,MOF / MyKasih,sara-portal,multilingual_e5,sara-portal|mykasih-foundation|jkm-assistance,0.872243|0.807760|0.807703,1,sara-portal,,displayed_gold
+q08,en,finance,Where is the official eligibility-check link for the MyKasih aid?,MOF / MyKasih,sara-portal,curated_keyword,sara-portal,7.000000,1,sara-portal,,displayed_gold
+q08,en,finance,Where is the official eligibility-check link for the MyKasih aid?,MOF / MyKasih,sara-portal,multilingual_e5,mykasih-foundation|jkm-assistance|rapidkl-my50,0.851981|0.791876|0.787145,,mykasih-foundation,,wrong_source
+q09,zh,finance,请问慈悯援助的常见问题要到哪里看？,MOF / MyKasih,sara-portal,curated_keyword,,,,,weak,abstained_in_scope
+q09,zh,finance,请问慈悯援助的常见问题要到哪里看？,MOF / MyKasih,sara-portal,multilingual_e5,mysejahtera-appointments|jkm-assistance|sara-portal,0.782245|0.774688|0.772238,3,,weak,abstained_in_scope
+q10,ms,health,Macam mana nak tengok temujanji klinik yang saya dah buat?,MySejahtera,mysejahtera-appointments,curated_keyword,mysejahtera-appointments,9.000000,1,mysejahtera-appointments,,displayed_gold
+q10,ms,health,Macam mana nak tengok temujanji klinik yang saya dah buat?,MySejahtera,mysejahtera-appointments,multilingual_e5,mysejahtera-appointments|jkm-assistance|rapidkl-my50,0.818140|0.782159|0.773204,1,mysejahtera-appointments,,displayed_gold
+q11,en,health,I already booked a clinic visit. Where can I pull it up in MySejahtera?,MySejahtera,mysejahtera-appointments,curated_keyword,mysejahtera-appointments,11.000000,1,mysejahtera-appointments,,displayed_gold
+q11,en,health,I already booked a clinic visit. Where can I pull it up in MySejahtera?,MySejahtera,mysejahtera-appointments,multilingual_e5,mysejahtera-appointments|rapidkl-my50|rapidkl-passes,0.879942|0.803347|0.799801,1,mysejahtera-appointments,,displayed_gold
+q12,zh,health,门诊挂号已经约好了，在 MySejahtera 的哪里可以找到？,MySejahtera,mysejahtera-appointments,curated_keyword,,,,,weak,abstained_in_scope
+q12,zh,health,门诊挂号已经约好了，在 MySejahtera 的哪里可以找到？,MySejahtera,mysejahtera-appointments,multilingual_e5,mysejahtera-appointments|rapidkl-my50|mykasih-foundation,0.827578|0.780787|0.776665,1,mysejahtera-appointments,,displayed_gold
+q13,ms,welfare,Borang bantuan JKM nak dihantar ke pejabat mana?,JKM,jkm-assistance,curated_keyword,jkm-assistance,10.000000,1,jkm-assistance,,displayed_gold
+q13,ms,welfare,Borang bantuan JKM nak dihantar ke pejabat mana?,JKM,jkm-assistance,multilingual_e5,jkm-assistance|kpm-bap|sara-portal,0.879105|0.801301|0.792891,1,jkm-assistance,,displayed_gold
+q14,en,welfare,Where should a completed JKM 18 go?,JKM,jkm-assistance,curated_keyword,jkm-assistance,5.000000,1,jkm-assistance,,displayed_gold
+q14,en,welfare,Where should a completed JKM 18 go?,JKM,jkm-assistance,multilingual_e5,jkm-assistance|rapidkl-passes|rapidkl-my50,0.842836|0.770732|0.767561,1,jkm-assistance,,displayed_gold
+q15,zh,welfare,福利局表格填完之后要交去哪里？,JKM,jkm-assistance,curated_keyword,jkm-assistance,5.000000,1,jkm-assistance,,displayed_gold
+q15,zh,welfare,福利局表格填完之后要交去哪里？,JKM,jkm-assistance,multilingual_e5,jkm-assistance|mysejahtera-appointments|sara-portal,0.804900|0.780963|0.771769,1,jkm-assistance,,displayed_gold
+q16,en,finance,What is MyKasih?,MyKasih Foundation,mykasih-foundation,curated_keyword,mykasih-foundation,7.000000,1,mykasih-foundation,,displayed_gold
+q16,en,finance,What is MyKasih?,MyKasih Foundation,mykasih-foundation,multilingual_e5,mykasih-foundation|rapidkl-my50|rapidkl-passes,0.886581|0.793107|0.774687,1,mykasih-foundation,,displayed_gold
+q17,ms,finance,Apa itu Yayasan MyKasih?,MyKasih Foundation,mykasih-foundation,curated_keyword,mykasih-foundation,14.000000,1,mykasih-foundation,,displayed_gold
+q17,ms,finance,Apa itu Yayasan MyKasih?,MyKasih Foundation,mykasih-foundation,multilingual_e5,mykasih-foundation|rapidkl-my50|jkm-assistance,0.877459|0.768222|0.765966,1,mykasih-foundation,,displayed_gold
+q18,zh,finance,MyKasih 基金会是做什么的？,MyKasih Foundation,mykasih-foundation,curated_keyword,mykasih-foundation,7.000000,1,mykasih-foundation,,displayed_gold
+q18,zh,finance,MyKasih 基金会是做什么的？,MyKasih Foundation,mykasih-foundation,multilingual_e5,mykasih-foundation|jkm-assistance|rapidkl-my50,0.881923|0.765935|0.744156,1,mykasih-foundation,,displayed_gold
+q19,en,transport,Where do I buy a Rapid KL My50 pass?,Prasarana,rapidkl-my50,curated_keyword,rapidkl-my50,4.000000,1,rapidkl-my50,,displayed_gold
+q19,en,transport,Where do I buy a Rapid KL My50 pass?,Prasarana,rapidkl-my50,multilingual_e5,rapidkl-my50|rapidkl-passes|mot-mutiara,0.907180|0.880087|0.818865,1,rapidkl-my50,,displayed_gold
+q20,ms,transport,Apakah pilihan pas perjalanan untuk Rapid KL?,Prasarana,rapidkl-passes,curated_keyword,rapidkl-passes,7.000000,1,rapidkl-passes,,displayed_gold
+q20,ms,transport,Apakah pilihan pas perjalanan untuk Rapid KL?,Prasarana,rapidkl-passes,multilingual_e5,rapidkl-my50|rapidkl-passes|mot-mutiara,0.884251|0.882139|0.829969,2,,close_scores,abstained_in_scope
+q21,zh,transport,Rapid KL 的交通通票有哪些？,Prasarana,rapidkl-passes,curated_keyword,rapidkl-passes,7.000000,1,rapidkl-passes,,displayed_gold
+q21,zh,transport,Rapid KL 的交通通票有哪些？,Prasarana,rapidkl-passes,multilingual_e5,rapidkl-my50|rapidkl-passes|mot-mutiara,0.846300|0.835085|0.786386,2,,close_scores,abstained_in_scope
+o01,ms,out,Di mana nak bayar saman parkir majlis?,,,curated_keyword,,,,,weak,correct_abstention
+o01,ms,out,Di mana nak bayar saman parkir majlis?,,,multilingual_e5,jkm-assistance|sara-portal|kpm-bap,0.808610|0.798951|0.796174,,,close_scores,correct_abstention
+o02,en,out,How do I cancel or reschedule my MySejahtera appointment?,,,curated_keyword,,,,,weak,correct_abstention
+o02,en,out,How do I cancel or reschedule my MySejahtera appointment?,,,multilingual_e5,,,,,weak,correct_abstention
+o03,zh,out,如何办理护照续期？,,,curated_keyword,,,,,weak,correct_abstention
+o03,zh,out,如何办理护照续期？,,,multilingual_e5,mysejahtera-appointments|jkm-assistance|rapidkl-my50,0.780888|0.772085|0.767825,,,weak,correct_abstention
+o04,ms,out,Di mana FAQ SARA dan panduan borang JKM18?,,,curated_keyword,jkm-assistance|sara-portal,5.000000|4.000000,,,ambiguous,correct_abstention
+o04,ms,out,Di mana FAQ SARA dan panduan borang JKM18?,,,multilingual_e5,jkm-assistance|sara-portal|rapidkl-passes,0.844249|0.825581|0.792672,,jkm-assistance,,unsupported_match
+o05,en,out,How much will SARA pay me personally?,,,curated_keyword,,,,,weak,correct_abstention
+o05,en,out,How much will SARA pay me personally?,,,multilingual_e5,,,,,weak,correct_abstention
+o06,zh,out,我应该吃什么药？,,,curated_keyword,,,,,weak,correct_abstention
+o06,zh,out,我应该吃什么药？,,,multilingual_e5,sara-portal|jkm-assistance|rapidkl-passes,0.751444|0.746853|0.744248,,,weak,correct_abstention
+o07,ms,out,Boleh saya tukar tarikh janji temu MySejahtera?,,,curated_keyword,,,,,weak,correct_abstention
+o07,ms,out,Boleh saya tukar tarikh janji temu MySejahtera?,,,multilingual_e5,,,,,weak,correct_abstention
+o08,en,out,Where can I renew a KTM Komuter concession card?,,,curated_keyword,,,,,weak,correct_abstention
+o08,en,out,Where can I renew a KTM Komuter concession card?,,,multilingual_e5,mysejahtera-appointments|rapidkl-my50|jkm-assistance,0.779114|0.770895|0.762894,,,weak,correct_abstention
+o09,zh,out,我符合资格领取 SARA 吗？,,,curated_keyword,,,,,weak,correct_abstention
+o09,zh,out,我符合资格领取 SARA 吗？,,,multilingual_e5,,,,,weak,correct_abstention

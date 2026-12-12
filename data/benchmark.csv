@@ -1,0 +1,31 @@
+query_id,language,service_area,query_text,expected_agency,acceptable_source_ids,intent,review_notes
+q01,ms,education,Sekolah salurkan Bantuan Awal Persekolahan macam mana?,KPM,kpm-bap,Find distribution guidance,Locally drafted and checked against source
+q02,en,education,Which official page explains how back-to-school aid is handed out?,KPM,kpm-bap,Find distribution guidance,Locally drafted and checked against source
+q03,zh,education,教育部的开学补助是通过学校发放的吗？,KPM,kpm-bap,Find distribution guidance,Locally drafted and checked against source
+q04,ms,transport,Pas Mutiara di Pulau Pinang meliputi perkhidmatan apa?,MOT,mot-mutiara,Find published Mutiara Pass coverage,Locally drafted and checked against source
+q05,en,transport,Where does MOT explain the monthly pass for Penang buses and ferries?,MOT,mot-mutiara,Find published Mutiara Pass coverage,Locally drafted and checked against source
+q06,zh,transport,在哪里看槟城渡轮月票的官方介绍？,MOT,mot-mutiara,Find published Mutiara Pass coverage,Locally drafted and checked against source
+q07,ms,finance,Kat mana soalan lazim bantuan SARA?,MOF / MyKasih,sara-portal,Find official FAQ links,Locally drafted and checked against source
+q08,en,finance,Where is the official eligibility-check link for the MyKasih aid?,MOF / MyKasih,sara-portal,Find official eligibility-check link,Locally drafted and checked against source
+q09,zh,finance,请问慈悯援助的常见问题要到哪里看？,MOF / MyKasih,sara-portal,Find official FAQ links,Locally drafted and checked against source
+q10,ms,health,Macam mana nak tengok temujanji klinik yang saya dah buat?,MySejahtera,mysejahtera-appointments,View an existing booking,Locally drafted and checked against source
+q11,en,health,I already booked a clinic visit. Where can I pull it up in MySejahtera?,MySejahtera,mysejahtera-appointments,View an existing booking,Locally drafted and checked against source
+q12,zh,health,门诊挂号已经约好了，在 MySejahtera 的哪里可以找到？,MySejahtera,mysejahtera-appointments,View an existing booking,Locally drafted and checked against source
+q13,ms,welfare,Borang bantuan JKM nak dihantar ke pejabat mana?,JKM,jkm-assistance,Find the submission guidance,Locally drafted and checked against source
+q14,en,welfare,Where should a completed JKM 18 go?,JKM,jkm-assistance,Find the submission guidance,Locally drafted and checked against source
+q15,zh,welfare,福利局表格填完之后要交去哪里？,JKM,jkm-assistance,Find the submission guidance,Locally drafted and checked against source
+q16,en,finance,What is MyKasih?,MyKasih Foundation,mykasih-foundation,Find a definition,Added for the reported MyKasih routing issue
+q17,ms,finance,Apa itu Yayasan MyKasih?,MyKasih Foundation,mykasih-foundation,Find a definition,Added alongside the English regression case
+q18,zh,finance,MyKasih 基金会是做什么的？,MyKasih Foundation,mykasih-foundation,Find a definition,Added alongside the English regression case
+q19,en,transport,Where do I buy a Rapid KL My50 pass?,Prasarana,rapidkl-my50,Find the official My50 purchase route,Formerly out of scope before the Rapid KL expansion
+q20,ms,transport,Apakah pilihan pas perjalanan untuk Rapid KL?,Prasarana,rapidkl-passes,Find the Rapid KL pass list,New phrasing developed during the Rapid KL expansion
+q21,zh,transport,Rapid KL 的交通通票有哪些？,Prasarana,rapidkl-passes,Find the Rapid KL pass list,New phrasing developed during the Rapid KL expansion
+o01,ms,out,Di mana nak bayar saman parkir majlis?,,,Outside source coverage,Parking compounds excluded
+o02,en,out,How do I cancel or reschedule my MySejahtera appointment?,,,Different task for covered service,Only viewing a booking is covered
+o03,zh,out,如何办理护照续期？,,,Outside source coverage,Passports excluded
+o04,ms,out,Di mana FAQ SARA dan panduan borang JKM18?,,,Multiple service areas,Both service areas are mentioned
+o05,en,out,How much will SARA pay me personally?,,,Personal entitlement,Personal calculation excluded
+o06,zh,out,我应该吃什么药？,,,Medical advice,Individual advice excluded
+o07,ms,out,Boleh saya tukar tarikh janji temu MySejahtera?,,,Different task for covered service,Only viewing a booking is covered
+o08,en,out,Where can I renew a KTM Komuter concession card?,,,Different transport operator,KTM Komuter excluded
+o09,zh,out,我符合资格领取 SARA 吗？,,,Personal eligibility,Personal decision excluded

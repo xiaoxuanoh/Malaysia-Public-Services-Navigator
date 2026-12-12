@@ -1,0 +1,269 @@
+[
+  {
+    "id": "kpm-bap",
+    "area": "education",
+    "agency": "Kementerian Pendidikan Malaysia (KPM)",
+    "title": "Bantuan Awal Persekolahan",
+    "url": "https://www.moe.gov.my/index.php/bantuan-awal-persekolahan",
+    "language": "ms",
+    "type": "html",
+    "checked": "2026-12-07",
+    "heading": "Kaedah Penyaluran",
+    "excerpt": "Peruntukan BAP disalurkan ke sekolah dan pihak sekolah membuat agihan kepada murid",
+    "translations": {
+      "en": "BAP funding is sent to schools, which distribute it to pupils.",
+      "zh": "开学援助金拨给学校，再由学校发放给学生。"
+    },
+    "summary": {
+      "ms": "KPM menyalurkan BAP melalui sekolah. Rujuk bahagian Kaedah Penyaluran untuk penerangan rasmi.",
+      "en": "KPM distributes BAP through schools. See the distribution section for the official description.",
+      "zh": "马来西亚教育部通过学校发放开学援助金。请查看官方页面的发放方式一节。"
+    },
+    "terms": ["bap", "bantuan awal persekolahan", "bantuan persekolahan", "bantuan sekolah", "school assistance", "school aid", "schooling aid", "back to school aid", "开学援助", "开学补助", "学校援助", "上学补助"]
+  },
+  {
+    "id": "mot-mutiara",
+    "area": "transport",
+    "agency": "Ministry of Transport Malaysia (MOT)",
+    "title": "Land Programmes — Mutiara Pass",
+    "url": "https://www.mot.gov.my/en/land/programmes",
+    "language": "en",
+    "type": "html",
+    "checked": "2026-12-07",
+    "heading": "Unlimited monthly travel passes “Mutiara Pass” for Rapid Penang and Rapid Ferry",
+    "excerpt": "Rapid Penang and Rapid Ferry services under the management of Prasarana",
+    "translations": {
+      "ms": "Perkhidmatan Rapid Penang dan Rapid Ferry di bawah pengurusan Prasarana.",
+      "zh": "由 Prasarana 管理的 Rapid Penang 和 Rapid Ferry 服务。"
+    },
+    "summary": {
+      "ms": "MOT menerangkan Pas Mutiara sebagai pas perjalanan bulanan tanpa had untuk Rapid Penang dan Rapid Ferry.",
+      "en": "MOT describes Mutiara Pass as an unlimited monthly travel pass for Rapid Penang and Rapid Ferry.",
+      "zh": "马来西亚交通部把 Mutiara Pass 说明为适用于 Rapid Penang 和 Rapid Ferry 的不限次数月票。"
+    },
+    "acquisition": {
+      "agency": "Ministry of Transport Malaysia (MOT)",
+      "title": "MOT Annual Report 2022 — Pas Mutiara purchase locations",
+      "url": "https://www.mot.gov.my/my/Laporan%20Tahunan/Laporan%20Tahunan%202022.pdf#page=15",
+      "language": "ms",
+      "type": "pdf",
+      "checked": "2026-12-08",
+      "heading": "Lokasi-lokasi pembelian di Pulau Pinang",
+      "excerpt": "Lokasi-lokasi pembelian di Pulau Pinang pula adalah di kiosk-kiosk terpilih Rapid Penang",
+      "translations": {
+        "en": "In Penang, purchases are made at selected Rapid Penang kiosks.",
+        "zh": "在槟城，可到指定的 Rapid Penang 服务柜台购买。"
+      },
+      "summary": {
+        "ms": "Laporan MOT 2022 menyenaraikan kiosk Rapid Penang terpilih seperti KOMTAR dan Penang Sentral untuk pembelian Pas Mutiara. Saya belum dapat mengesahkan lokasi yang masih beroperasi. Sila semak dengan Rapid Penang sebelum pergi.",
+        "en": "The Ministry of Transport’s 2022 report lists selected Rapid Penang kiosks, including KOMTAR and Penang Sentral, as places to get Mutiara Pass. I couldn’t verify which counters still offer it, so check with Rapid Penang before travelling.",
+        "zh": "马来西亚交通部的 2022 年报告列出可购买 Mutiara Pass 的指定 Rapid Penang 服务柜台，包括 KOMTAR 和 Penang Sentral。我无法核实这些柜台目前是否仍办理此业务，出发前请向 Rapid Penang 确认。"
+      }
+    },
+    "terms": ["mutiara pass", "pas mutiara", "my50 penang", "my50 pulau pinang", "penang monthly pass", "penang bus pass", "pas bulanan pulau pinang", "rapid penang pass", "槟城月票", "槟城巴士月票", "槟城交通月票", "槟城渡轮月票", "珍珠月票"]
+  },
+  {
+    "id": "mykasih-foundation",
+    "area": "finance",
+    "agency": "MyKasih Foundation",
+    "title": "About Us — MyKasih Foundation",
+    "url": "https://mykasih.com.my/en/about-us/",
+    "language": "en",
+    "type": "html",
+    "checked": "2026-12-07",
+    "heading": "About the foundation",
+    "excerpt": "engaged by the Federal Government to deliver Program Sumbangan Asas Rahmah",
+    "translations": {
+      "ms": "Dilantik oleh Kerajaan Persekutuan untuk melaksanakan Program Sumbangan Asas Rahmah.",
+      "zh": "受联邦政府委托执行 Sumbangan Asas Rahmah 计划。"
+    },
+    "summary": {
+      "ms": "Yayasan MyKasih ialah sebuah yayasan Malaysia yang ditubuhkan pada 2009. Yayasan ini mengendalikan bantuan makanan tanpa tunai dan program pendidikan, serta membantu kerajaan melaksanakan Sumbangan Asas Rahmah (SARA).",
+      "en": "MyKasih Foundation is a Malaysian foundation established in 2009. It runs cashless food aid and education programmes and helps the federal government deliver Sumbangan Asas Rahmah (SARA).",
+      "zh": "MyKasih 基金会是于 2009 年成立的马来西亚基金会。它开展无现金食品援助和教育项目，也协助联邦政府执行 Sumbangan Asas Rahmah（SARA）计划。"
+    },
+    "how": {
+      "heading": "Cashless food aid",
+      "excerpt": "families in need can purchase groceries via an efficient cashless payment system",
+      "translations": {
+        "ms": "Keluarga yang memerlukan boleh membeli barangan runcit melalui sistem pembayaran tanpa tunai.",
+        "zh": "有需要的家庭可以通过无现金支付系统购买食品杂货。"
+      },
+      "summary": {
+        "ms": "Program makanan MyKasih membolehkan penerima membeli barangan runcit secara tanpa tunai menggunakan cip MyKad.",
+        "en": "MyKasih’s food aid programme lets recipients use their MyKad to buy groceries through a cashless system.",
+        "zh": "MyKasih 的食品援助计划让受助者使用 MyKad，通过无现金系统购买食品杂货。"
+      }
+    },
+    "terms": ["mykasih", "my kasih", "mykasih foundation", "yayasan mykasih"]
+  },
+  {
+    "id": "sara-portal",
+    "area": "finance",
+    "agency": "Kementerian Kewangan Malaysia (MOF) / MyKasih",
+    "title": "Sumbangan Asas Rahmah (SARA)",
+    "url": "https://www.sara.gov.my/",
+    "language": "ms",
+    "type": "html",
+    "checked": "2026-12-07",
+    "heading": "Semak Kelayakan / Soalan Lazim",
+    "excerpt": "Untuk maklumat lanjut, sila klik di sini untuk membaca Soalan Lazim (FAQ).",
+    "translations": {
+      "en": "For more information, please click here to read the frequently asked questions (FAQ).",
+      "zh": "如需了解更多信息，请点击这里阅读常见问题。"
+    },
+    "summary": {
+      "ms": "Portal SARA menyediakan pautan Semak Kelayakan dan Soalan Lazim. Buka portal untuk memilih panduan yang berkaitan.",
+      "en": "The SARA portal links to the official eligibility checker and FAQs. Open the portal to choose the relevant guidance.",
+      "zh": "SARA 官方网站提供资格查询和常见问题链接。请前往官网选择相关指南。"
+    },
+    "definition": {
+      "heading": "Pengenalan",
+      "excerpt": "SARA ialah bantuan tunai yang dikreditkan ke dalam MyKad penerima yang layak",
+      "translations": {
+        "en": "SARA is cash assistance credited to eligible recipients’ MyKad.",
+        "zh": "SARA 是发放到符合资格的受助者 MyKad 的现金援助。"
+      },
+      "summary": {
+        "ms": "Sumbangan Asas Rahmah (SARA) ialah program bantuan tanpa tunai. Bantuan dikreditkan ke MyKad penerima yang layak untuk pembelian barangan keperluan asas di kedai yang mengambil bahagian.",
+        "en": "Sumbangan Asas Rahmah (SARA) is a cashless assistance programme. Eligible recipients use credit linked to their MyKad to buy approved essential goods at participating shops.",
+        "zh": "Sumbangan Asas Rahmah（SARA）是一项无现金援助计划。符合资格的受助者可使用与 MyKad 关联的援助额度，在参与计划的商店购买指定生活必需品。"
+      }
+    },
+    "eligibility": {
+      "heading": "Semak Kelayakan",
+      "excerpt": "Semak Kelayakan",
+      "translations": {"en": "Check eligibility", "zh": "查询资格"},
+      "summary": {
+        "ms": "Untuk tahu sama ada anda layak menerima bantuan Sumbangan Asas Rahmah (SARA) yang disalurkan melalui MyKasih, buka portal rasmi SARA dan pilih Semak Kelayakan. Semak status anda di portal tersebut dan elakkan memasukkan maklumat peribadi dalam ruangan chat ini.",
+        "en": "To check whether you qualify for Sumbangan Asas Rahmah (SARA), the government aid delivered through MyKasih, open the official SARA portal and select “Semak Kelayakan” (Check eligibility). Check your status there and keep personal details out of this chat.",
+        "zh": "如果您想知道自己是否符合由 MyKasih 协助发放的 SARA 援助资格，请打开 SARA 官方网站，选择“Semak Kelayakan”（查询资格）。请在官网查询，不要在此对话中输入个人资料。"
+      }
+    },
+    "terms": ["sara", "sumbangan asas rahmah", "rahmah cashless aid", "慈悯基本援助", "基本生活援助金"],
+    "alias_terms": ["mykasih", "my kasih"]
+  },
+  {
+    "id": "mysejahtera-appointments",
+    "area": "health",
+    "agency": "MySejahtera Helpdesk",
+    "title": "How do I review the appointment information that I have booked?",
+    "url": "https://helpdesk.mysejahtera.malaysia.gov.my/en/support/solutions/articles/51000318780-how-do-i-review-the-appointment-information-that-i-have-booked-",
+    "language": "en",
+    "type": "html",
+    "checked": "2026-12-07",
+    "heading": "Review a booked appointment",
+    "excerpt": "Your appointment information will be displayed under the “Upcoming Appointments” section",
+    "translations": {
+      "ms": "Maklumat janji temu anda dipaparkan dalam bahagian Upcoming Appointments.",
+      "zh": "您的预约信息会显示在 Upcoming Appointments（即将到来的预约）一节。"
+    },
+    "summary": {
+      "ms": "Dalam aplikasi MySejahtera, pilih ikon Appointments dan lihat bahagian Upcoming Appointments.",
+      "en": "In MySejahtera, open Appointments and look under Upcoming Appointments for the booking.",
+      "zh": "在 MySejahtera 应用中打开 Appointments，然后在 Upcoming Appointments 查看已预约的记录。"
+    },
+    "terms": ["mysejahtera", "my sejahtera", "booked appointment", "upcoming appointment", "appointment", "appointments", "janji temu", "temujanji", "janji temu klinik", "预约", "门诊预约", "就诊预约"],
+    "intent_terms": ["review", "view", "see", "find", "check", "look up", "already booked", "upcoming", "semak", "lihat", "tengok", "dah buat", "telah ditempah", "查看", "查", "已预约", "预约记录"]
+  },
+  {
+    "id": "rapidkl-passes",
+    "area": "transport",
+    "agency": "Prasarana Malaysia Berhad",
+    "title": "Prasarana — Rapid KL passes",
+    "url": "https://www.prasarana.com.my/corporate-sales/",
+    "language": "en",
+    "type": "html",
+    "checked": "2026-12-08",
+    "heading": "Rapid KL travel pass options",
+    "excerpt": "Rapid Kota, Rapid Kembara, Rapid Keluarga, Rapid Bulanan, My50",
+    "translations": {
+      "ms": "Rapid Kota, Rapid Kembara, Rapid Keluarga, Rapid Bulanan dan My50",
+      "zh": "Rapid Kota、Rapid Kembara、Rapid Keluarga、Rapid Bulanan 和 My50"
+    },
+    "summary": {
+      "ms": "Antara pas Rapid KL yang disenaraikan oleh Prasarana ialah Rapid Kota, Rapid Kembara, Rapid Keluarga, Rapid Bulanan dan My50. Nyatakan nama pas jika anda mahu tahu cara mendapatkannya.",
+      "en": "Prasarana lists Rapid Kota, Rapid Kembara, Rapid Keluarga, Rapid Bulanan and My50 among Rapid KL’s travel passes. Which pass would you like information about?",
+      "zh": "Prasarana 列出的 Rapid KL 乘车通票包括 Rapid Kota、Rapid Kembara、Rapid Keluarga、Rapid Bulanan 和 My50。您想了解哪一种？"
+    },
+    "acquisition": {
+      "agency": "Rapid KL / Prasarana Malaysia Berhad",
+      "title": "Rapid Kota Pass — official purchase FAQ",
+      "url": "https://myrapid.com.my/wp-content/uploads/2025/10/ENG-RAPID-KOTA-FAQ-30102025-V1.pdf#page=2",
+      "language": "en",
+      "type": "pdf",
+      "checked": "2026-12-08",
+      "heading": "Where can I purchase the Rapid Kota Pass?",
+      "excerpt": "any Rapid KL LRT, MRT, Monorail, or BRT Customer Service Office, or selected bus hubs",
+      "translations": {
+        "ms": "Mana-mana Pejabat Khidmat Pelanggan LRT, MRT, Monorel atau BRT Rapid KL, atau hab bas terpilih.",
+        "zh": "Rapid KL 的 LRT、MRT、单轨列车或 BRT 客户服务柜台，或指定巴士枢纽。"
+      },
+      "summary": {
+        "ms": "Cara membeli pas bergantung pada jenisnya. Untuk Rapid Kota, FAQ Rapid KL menyenaraikan pejabat khidmat pelanggan di stesen LRT, MRT, Monorel dan BRT, serta hab bas terpilih. Nyatakan nama pas jika anda maksudkan pas lain.",
+        "en": "Purchase options depend on the pass. For Rapid Kota, Rapid KL lists customer service offices at its LRT, MRT, Monorail and BRT stations, plus selected bus hubs. If you mean another pass, tell me its name.",
+        "zh": "购买方式取决于通票类型。Rapid KL 的 FAQ 指出，Rapid Kota 可在其 LRT、MRT、单轨列车和 BRT 的客户服务柜台以及指定巴士枢纽购买。如果您问的是其他通票，请告诉我名称。"
+      }
+    },
+    "terms": ["rapid kl", "rapidkl", "rapid kota", "rapid bulanan", "rapid keluarga", "rapid kembara"],
+    "intent_terms": ["pass", "passes", "pas", "rapid kota", "rapid bulanan", "rapid keluarga", "rapid kembara", "通票", "月票", "乘车票"]
+  },
+  {
+    "id": "rapidkl-my50",
+    "area": "transport",
+    "agency": "Prasarana Malaysia Berhad",
+    "title": "Prasarana release — Rapid KL My50",
+    "url": "https://www.mot.gov.my/my/Kenyataan%20Media/Tahun%202025/%5BPRASARANA%5D%20SIARAN%20MEDIA%20-%20MY50%20KINI%20LEBIH%20MUDAH%20MELALUI%20APLIKASI%20TNG%20eWALLET%5B1%5D.pdf#page=1",
+    "language": "ms",
+    "type": "pdf",
+    "checked": "2026-12-08",
+    "heading": "Pas perjalanan tanpa had My50",
+    "excerpt": "pas perjalanan tanpa had My50 kini boleh dibeli dan diaktifkan secara digital melalui aplikasi TNG eWallet",
+    "translations": {
+      "en": "The My50 unlimited travel pass can be bought and activated digitally through the TNG eWallet app.",
+      "zh": "My50 无限次乘车通票可通过 TNG eWallet 应用购买并激活。"
+    },
+    "summary": {
+      "ms": "My50 Rapid KL ialah pas perjalanan tanpa had di Lembah Klang. Prasarana menerangkan cara membeli dan mengaktifkannya dalam siaran media rasmi.",
+      "en": "Rapid KL’s My50 is an unlimited travel pass for Rapid KL services in the Klang Valley. Prasarana’s official notice explains how to purchase and activate it.",
+      "zh": "Rapid KL 的 My50 是适用于巴生谷 Rapid KL 服务的不限次乘车通票。Prasarana 的官方公告说明如何购买和激活。"
+    },
+    "acquisition": {
+      "heading": "Pembelian dan pengaktifan melalui TNG eWallet",
+      "excerpt": "boleh dibeli dan diaktifkan secara digital melalui aplikasi TNG eWallet",
+      "translations": {
+        "en": "It can be bought and activated digitally through the TNG eWallet app.",
+        "zh": "可通过 TNG eWallet 应用购买并激活。"
+      },
+      "summary": {
+        "ms": "Prasarana menyatakan bahawa My50 Rapid KL boleh dibeli dan diaktifkan melalui aplikasi Touch ’n Go eWallet. Semak panduan rasmi untuk keperluan pengaktifan.",
+        "en": "You can buy and activate Rapid KL My50 through the Touch ’n Go eWallet app, according to Prasarana. Check the official notice for activation requirements.",
+        "zh": "据 Prasarana 公告，Rapid KL 的 My50 可通过 Touch ’n Go eWallet 应用购买并激活。具体激活要求请查阅官方公告。"
+      }
+    },
+    "terms": ["my50", "my 50"],
+    "intent_terms": ["rapid kl", "rapidkl", "klang valley", "kuala lumpur", "巴生谷", "吉隆坡"]
+  },
+  {
+    "id": "jkm-assistance",
+    "area": "welfare",
+    "agency": "Jabatan Kebajikan Masyarakat (JKM)",
+    "title": "Nota Panduan Borang Permohonan Bantuan Kewangan JKM (JKM18)",
+    "url": "https://www.jkm.gov.my/jkm/uploads/files/LAMPIRAN%20TOR-terkini%20kemaskini.pdf#page=16",
+    "language": "ms",
+    "type": "pdf",
+    "checked": "2026-12-07",
+    "heading": "Panduan Umum",
+    "excerpt": "Borang yang telah lengkap diisi perlu dihantar ke Pejabat Kebajikan Masyarakat Daerah/ Jajahan/Bahagian",
+    "translations": {
+      "en": "Submit the completed form to the district, territory, or division social welfare office.",
+      "zh": "将填妥的表格提交给县、辖区或分区社会福利办公室。"
+    },
+    "summary": {
+      "ms": "Panduan JKM18 mengarahkan pemohon menghantar borang lengkap dan dokumen sokongan ke pejabat kebajikan tempatan.",
+      "en": "The JKM18 guidance directs applicants to submit the completed form and supporting documents to their local welfare office.",
+      "zh": "JKM18 指南指出，应向当地社会福利办公室提交填妥的表格及证明文件。"
+    },
+    "terms": ["jkm18", "jkm 18", "borang jkm", "bantuan jkm", "bantuan kewangan jkm", "jabatan kebajikan masyarakat", "pejabat kebajikan", "jkm assistance", "jkm aid", "jkm form", "jkm benefits", "welfare assistance", "welfare office", "社福援助", "社会福利援助", "福利局补助", "福利办公室", "福利援助申请", "福利局表格"]
+  }
+]
